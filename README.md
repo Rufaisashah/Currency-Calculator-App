@@ -11,7 +11,6 @@ A sleek, responsive, and functional currency converter built with vanilla JavaSc
 - **Real-Time Data:** Fetches the latest exchange rates using the `Open Exchange Rates API`.
 - **Smart Conversions:** Utilizes base-rate logic to convert between any two supported currencies (e.g., EUR to DKK).
 - **Professional UI:** Styled with CSS Root variables for high maintainability and a modern aesthetic.
-- **Auto-Formatting:** Uses the `Intl.NumberFormat` API to display localized currency symbols ($, €, kr., etc.).
 - **Validation:** Built-in error handling for invalid or negative inputs.
 
 ---
