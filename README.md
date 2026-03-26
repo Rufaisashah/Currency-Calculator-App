@@ -3,7 +3,7 @@
 A sleek, responsive, and functional currency converter built with vanilla JavaScript. This application fetches real-time exchange rates from a live API to provide accurate financial conversions.
 
 ## 🚀 Live Demo
-[View the Live Project Here](https://your-username.github.io/your-repo-name/)
+[View the Live Project Here](https://rufaisashah.github.io/Currency-Calculator-App/)
 
 ---
 
